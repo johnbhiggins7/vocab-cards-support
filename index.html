@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vocab Cards — Support</title>
+  <style>
+    :root {
+      --accent: #4a6cf7;
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1a1a2e;
+      --muted: #5a5a72;
+      --border: #e6e8ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; padding: 48px 24px 80px; }
+    header { text-align: center; margin-bottom: 40px; }
+    .logo {
+      width: 72px; height: 72px; border-radius: 18px;
+      background: var(--accent); display: inline-flex;
+      align-items: center; justify-content: center;
+      font-size: 38px; margin-bottom: 16px;
+    }
+    h1 { font-size: 28px; margin: 0 0 6px; }
+    .tagline { color: var(--muted); margin: 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 28px 28px; margin-bottom: 20px;
+    }
+    h2 { font-size: 19px; margin: 0 0 14px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .contact-btn {
+      display: inline-block; background: var(--accent); color: #fff;
+      padding: 12px 22px; border-radius: 10px; font-weight: 600;
+      margin-top: 4px;
+    }
+    .contact-btn:hover { text-decoration: none; opacity: 0.92; }
+    details { border-top: 1px solid var(--border); padding: 14px 0; }
+    details:last-child { border-bottom: 1px solid var(--border); }
+    summary { font-weight: 600; cursor: pointer; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::before { content: "+ "; color: var(--accent); font-weight: 700; }
+    details[open] summary::before { content: "– "; }
+    .faq-body { color: var(--muted); padding: 8px 0 4px; }
+    footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 36px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">📚</div>
+      <h1>Vocab Cards Support</h1>
+      <p class="tagline">Capture words anywhere. Remember them for good.</p>
+    </header>
+
+    <div class="card">
+      <h2>Need help?</h2>
+      <p>We're happy to help with any questions, bug reports, or feedback about Vocab Cards. We typically respond within 1–2 business days.</p>
+      <a class="contact-btn" href="mailto:johnbhiggins7@gmail.com?subject=Vocab%20Cards%20Support">Contact Support</a>
+      <p style="margin-top:16px; color:var(--muted);">Or email us directly at <a href="mailto:johnbhiggins7@gmail.com">johnbhiggins7@gmail.com</a></p>
+    </div>
+
+    <div class="card">
+      <h2>Frequently asked questions</h2>
+
+      <details>
+        <summary>How do I save a word from another app?</summary>
+        <div class="faq-body">Select a word or text in Safari, Mail, News, or any app, tap the system Share button, and choose “Vocab Cards.” The word is saved to your deck with its definition and source context.</div>
+      </details>
+
+      <details>
+        <summary>Does my vocabulary sync across my devices?</summary>
+        <div class="faq-body">Yes. Vocab Cards syncs privately through your own iCloud account, so your words appear on all your devices automatically. No separate account or login is required.</div>
+      </details>
+
+      <details>
+        <summary>What does Vocab Cards Unlimited include?</summary>
+        <div class="faq-body">Unlimited is a one-time purchase (no subscription) that removes the free-tier card limit so you can capture as many words as you like.</div>
+      </details>
+
+      <details>
+        <summary>How do I restore my purchase?</summary>
+        <div class="faq-body">Open the app, go to the upgrade screen, and tap “Restore Purchases.” Make sure you're signed in to the same Apple ID you used for the original purchase.</div>
+      </details>
+
+      <details>
+        <summary>How does the review scheduling work?</summary>
+        <div class="faq-body">Vocab Cards uses a proven SM-2 spaced-repetition algorithm to show each card right before you'd forget it. Each day, review the cards that are due to move words from “new” to “known.”</div>
+      </details>
+
+      <details>
+        <summary>Is my data private?</summary>
+        <div class="faq-body">Yes. Your words are stored in your own iCloud account and on your device. We don't collect personal data. Definitions are fetched from a public dictionary service.</div>
+      </details>
+    </div>
+
+    <footer>
+      <p>© 2026 Vocab Cards · <a href="mailto:johnbhiggins7@gmail.com">johnbhiggins7@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
